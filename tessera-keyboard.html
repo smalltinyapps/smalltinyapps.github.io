@@ -20,15 +20,10 @@
     <link rel="canonical" href="https://smalltinyapps.github.io/tessera-keyboard.html">
     <link rel="alternate" type="text/plain" title="LLM-optimized summary" href="/llms.txt">
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
-    
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="assets/icons/small-tiny-apps.png">
     <link rel="apple-touch-icon" href="assets/icons/small-tiny-apps.png">
-    <meta name="theme-color" content="#0a0a0c">
+    <meta name="theme-color" content="#0B0F19">
     
     <!-- JSON-LD Schema Markup -->
     <script type="application/ld+json">
@@ -67,12 +62,11 @@
                 <img src="assets/icons/small-tiny-apps.png" alt="Small Tiny Apps Logo" class="logo-icon">
                 <h1>Small Tiny Apps</h1>
             </a>
-            <nav>
+            <nav aria-label="Main Navigation">
                 <ul>
-                    <li><a href="index.html#home">Home</a></li>
-                    <li><a href="index.html#apps">Our Apps</a></li>
+                    <li><a href="index.html">Home</a></li>
                     <li><a href="https://www.reddit.com/r/TesseraKeyboard/" target="_blank" rel="noopener">Community</a></li>
-                    <li><a href="#" class="btn-primary" onclick="openContactModal(event)">Contact</a></li>
+                    <li><a href="#" class="btn-primary" onclick="openContactModal(event)" aria-label="Open Contact Modal">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -83,21 +77,20 @@
         <section class="app-landing-hero">
             <div class="container app-hero-container">
                 <div class="app-hero-text">
-                    <h1 class="hero-title">Type Faster.<br><span class="text-gradient">Fewer Mistakes.</span></h1>
+                    <h1 class="hero-title">Type Faster.<br>Fewer Mistakes.</h1>
                     <p class="hero-subtitle">The revolutionary 3x3 layout designed for the modern touch era. The ultimate MessagEase alternative for Android.</p>
-                    <div class="hero-actions" style="justify-content: flex-start;">
+                    <div class="hero-actions">
                         <a href="https://play.google.com/store/apps/details?id=com.smalltinyapps.tesserakeyboard" target="_blank" rel="noopener noreferrer" class="btn-primary">Download on Google Play</a>
                     </div>
                 </div>
                 <div class="app-hero-visual">
-                    <img class="promo-video" style="width: 100%; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.4); border: 1px solid var(--border-color);" src="assets/apps/tessera-keyboard/Tessera%20Keyboard%20Preview.gif" alt="Tessera Keyboard Promo">
+                    <img class="promo-video" src="assets/apps/tessera-keyboard/Tessera%20Keyboard%20Preview.gif" alt="Tessera Keyboard Promo">
                 </div>
             </div>
-            <div class="hero-background"></div>
         </section>
 
         <!-- Features Showcase -->
-        <section class="app-showcase-section" style="padding: var(--spacing-xl) 0;">
+        <section class="app-showcase-section">
             <div class="container">
                 <header class="section-header">
                     <h2>Transform Your Typing Experience</h2>
@@ -197,22 +190,22 @@
         </section>
         
         <!-- Community Section -->
-        <section class="app-cta-section" style="padding: 4rem 0; text-align: center;">
+        <section class="app-cta-section app-community-section">
             <div class="container">
-                <h2 style="font-size: 2rem; margin-bottom: 1rem;">Join the Community</h2>
-                <p style="color: var(--text-secondary); max-width: 600px; margin: 1rem auto 2rem; font-size: 1.1rem;">Connect with other users, share custom layouts, and get the latest updates on the official Tessera Keyboard subreddit.</p>
-                <div class="hero-actions" style="justify-content: center;">
+                <h2>Join the Community</h2>
+                <p>Connect with other users, share custom layouts, and get the latest updates on the official Tessera Keyboard subreddit.</p>
+                <div class="hero-actions">
                     <a href="https://www.reddit.com/r/TesseraKeyboard/" target="_blank" rel="noopener" class="btn-secondary">Visit r/TesseraKeyboard</a>
                 </div>
             </div>
         </section>
 
         <!-- Call to Action -->
-        <section class="app-cta-section" style="padding: 6rem 0; text-align: center; background: var(--bg-secondary);">
+        <section class="app-cta-section app-final-cta">
             <div class="container">
-                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Ready to Transform Your Typing?</h2>
-                <p style="color: var(--text-secondary); max-width: 600px; margin: 1rem auto 2rem; font-size: 1.1rem;">Join the revolution and experience the unparalleled speed and accuracy of the 3x3 gesture grid.</p>
-                <div class="hero-actions" style="justify-content: center;">
+                <h2>Ready to Transform Your Typing?</h2>
+                <p>Join the revolution and experience the unparalleled speed and accuracy of the 3x3 gesture grid.</p>
+                <div class="hero-actions">
                     <a href="https://play.google.com/store/apps/details?id=com.smalltinyapps.tesserakeyboard" target="_blank" rel="noopener noreferrer" class="btn-primary">Download Keyboard</a>
                     <a href="https://play.google.com/store/apps/details?id=com.smalltinyapps.tesseramastery" target="_blank" rel="noopener noreferrer" class="btn-secondary">Get Mastery Game</a>
                 </div>
@@ -222,38 +215,51 @@
     </main>
 
     <footer>
-        <div class="container footer-content" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+        <div class="container footer-content">
             <div class="footer-brand">
                 <h2>Small Tiny Apps</h2>
                 <p>Minimalist Android development studio.</p>
             </div>
-            <div class="footer-links" style="display: flex; gap: 1.5rem; align-items: center;">
-                <a href="privacy-policy-tessera-keyboard.html" style="color: var(--text-secondary); font-size: 0.9rem; text-decoration: underline;">Privacy Policy</a>
-                <a href="terms-tessera-keyboard.html" style="color: var(--text-secondary); font-size: 0.9rem; text-decoration: underline;">Terms of Service</a>
-                <a href="mailto:smalltinyapps@gmail.com" style="color: var(--text-secondary); font-size: 0.9rem;">Contact</a>
+            <div class="footer-links">
+                <a href="privacy-policy-tessera-keyboard.html">Privacy Policy</a>
+                <a href="terms-tessera-keyboard.html">Terms of Service</a>
+                <a href="mailto:smalltinyapps@gmail.com">Contact</a>
             </div>
         </div>
     </footer>
 
     <!-- Contact Modal -->
-    <div class="modal-overlay" id="contactModal" onclick="closeContactModal(event)">
+    <div class="modal-overlay" id="contactModal" onclick="closeContactModal(event)" aria-labelledby="contactModalTitle" role="dialog" aria-modal="true">
         <div class="modal-content" onclick="event.stopPropagation()">
-            <button class="modal-close" onclick="closeContactModal(event)">&times;</button>
-            <h3>Contact Us</h3>
+            <button class="modal-close" onclick="closeContactModal(event)" aria-label="Close Contact Modal">&times;</button>
+            <h3 id="contactModalTitle">Contact Us</h3>
             <p>We'd love to hear from you!</p>
-            <a href="mailto:smalltinyapps@gmail.com" class="btn-primary" style="width: 100%;">smalltinyapps@gmail.com</a>
+            <a href="mailto:smalltinyapps@gmail.com" class="btn-primary" style="width: 100%;" aria-label="Email smalltinyapps@gmail.com">smalltinyapps@gmail.com</a>
         </div>
     </div>
 
     <script>
         function openContactModal(e) {
-            e.preventDefault();
-            document.getElementById('contactModal').classList.add('active');
+            if (e) e.preventDefault();
+            var modal = document.getElementById('contactModal');
+            var trigger = e && e.currentTarget ? e.currentTarget : null;
+            if (trigger && trigger.getBoundingClientRect) {
+                var rect = trigger.getBoundingClientRect();
+                var rightOffset = Math.max(16, window.innerWidth - rect.right);
+                var arrowRight = Math.max(16, Math.round(rect.width / 2) - 6);
+                modal.style.setProperty('--callout-top', Math.round(rect.bottom + 12) + 'px');
+                modal.style.setProperty('--callout-right', Math.round(rightOffset) + 'px');
+                modal.style.setProperty('--callout-arrow-right', arrowRight + 'px');
+            }
+            modal.classList.toggle('active');
         }
         function closeContactModal(e) {
-            if(e) e.preventDefault();
+            if (e) e.preventDefault();
             document.getElementById('contactModal').classList.remove('active');
         }
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') closeContactModal();
+        });
     </script>
 </body>
 </html>

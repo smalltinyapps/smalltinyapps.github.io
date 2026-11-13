@@ -21,11 +21,6 @@
     <link rel="canonical" href="https://smalltinyapps.github.io/">
     <link rel="alternate" type="text/plain" title="LLM-optimized summary" href="/llms.txt">
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
-    
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="assets/icons/small-tiny-apps.png">
     <link rel="apple-touch-icon" href="assets/icons/small-tiny-apps.png">
@@ -145,8 +140,6 @@
             </a>
             <nav aria-label="Main Navigation">
                 <ul>
-                    <li><a href="#home" aria-label="Go to Home section">Home</a></li>
-                    <li><a href="#apps" aria-label="Go to Our Apps section">Our Apps</a></li>
                     <li><a href="#" class="btn-primary" onclick="openContactModal(event)" aria-label="Open Contact Modal">Contact</a></li>
                 </ul>
             </nav>
@@ -154,23 +147,11 @@
     </header>
 
     <main>
-        <section id="home" class="hero-section" aria-label="Hero Section">
-            <div class="container hero-content">
-                <h2 class="hero-title">Crafting Elegant<br><span class="text-gradient">Android Experiences</span></h2>
-                <p class="hero-subtitle">High-quality tools without the noise. No ads. No tracking. No data harvesting. Experience mobile exactly the way it was meant to be.</p>
-                <div class="hero-actions">
-                    <a href="#apps" class="btn-primary" aria-label="Explore Our Apps">Explore Our Apps</a>
-                    <a href="#" class="btn-secondary" onclick="openContactModal(event)" aria-label="Open Contact Modal to Get in Touch">Get in Touch</a>
-                </div>
-            </div>
-            <div class="hero-background" aria-hidden="true"></div>
-        </section>
-
         <section id="apps" class="apps-section" aria-labelledby="apps-heading">
             <div class="container">
                 <header class="section-header">
                     <h2 id="apps-heading">Our Applications</h2>
-                    <p>Discover our portfolio of utility and productivity tools.</p>
+                    <p>High-quality tools without the noise. No ads. No tracking. No data harvesting.<br>Experience mobile exactly the way it was meant to be.</p>
                 </header>
                 
                 <div class="apps-grid">
@@ -321,7 +302,6 @@
                 <p>Minimalist Android development studio.</p>
             </div>
             <div class="footer-links" style="display: flex; gap: 1.5rem; align-items: center;">
-                <a href="#apps" style="color: var(--text-secondary); font-size: 0.9rem;">Our Apps</a>
                 <a href="mailto:smalltinyapps@gmail.com" style="color: var(--text-secondary); font-size: 0.9rem;">Contact</a>
             </div>
         </div>
@@ -339,13 +319,26 @@
 
     <script>
         function openContactModal(e) {
-            e.preventDefault();
-            document.getElementById('contactModal').classList.add('active');
+            if (e) e.preventDefault();
+            var modal = document.getElementById('contactModal');
+            var trigger = e && e.currentTarget ? e.currentTarget : null;
+            if (trigger && trigger.getBoundingClientRect) {
+                var rect = trigger.getBoundingClientRect();
+                var rightOffset = Math.max(16, window.innerWidth - rect.right);
+                var arrowRight = Math.max(16, Math.round(rect.width / 2) - 6);
+                modal.style.setProperty('--callout-top', Math.round(rect.bottom + 12) + 'px');
+                modal.style.setProperty('--callout-right', Math.round(rightOffset) + 'px');
+                modal.style.setProperty('--callout-arrow-right', arrowRight + 'px');
+            }
+            modal.classList.toggle('active');
         }
         function closeContactModal(e) {
-            if(e) e.preventDefault();
+            if (e) e.preventDefault();
             document.getElementById('contactModal').classList.remove('active');
         }
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') closeContactModal();
+        });
     </script>
 </body>
 </html>
