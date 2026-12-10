@@ -108,10 +108,12 @@ a {
     flex-shrink: 0;
 }
 
-.logo h1 {
+.logo h1,
+.logo .logo-title {
     font-size: 1.0625rem;
     font-weight: 600;
     letter-spacing: -0.01em;
+    line-height: 1.25;
 }
 
 nav {
@@ -196,6 +198,7 @@ nav a:hover:not(.btn-primary) {
     margin-bottom: 32px;
 }
 
+.section-header h1,
 .section-header h2 {
     font-size: 1.75rem;
     font-weight: 600;
@@ -264,6 +267,10 @@ nav a:hover:not(.btn-primary) {
     color: var(--text-primary);
     margin-bottom: 8px;
     text-align: left;
+}
+
+.app-details h3 a:hover {
+    color: var(--accent-hover);
 }
 
 .app-description {
@@ -468,7 +475,25 @@ footer {
     line-height: 1.65;
     color: var(--text-secondary);
     margin-bottom: 24px;
-    max-width: 520px;
+    max-width: 540px;
+}
+
+.hero-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    margin-top: 20px;
+    padding: 0;
+}
+
+.hero-facts li {
+    font-size: 0.8125rem;
+    color: var(--text-secondary);
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    padding: 4px 12px;
 }
 
 .app-hero-visual {
@@ -513,6 +538,120 @@ footer {
     background-color: var(--bg-secondary);
 }
 
+/* Comparison Table & FAQ Sections */
+.comparison-section,
+.faq-section {
+    padding: 64px 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.comparison-section {
+    background-color: var(--bg-secondary);
+}
+
+.comparison-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    min-width: 600px;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: top;
+    font-size: 0.9375rem;
+    line-height: 1.55;
+}
+
+.comparison-table thead th {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    font-weight: 600;
+    font-size: 0.9375rem;
+}
+
+.comparison-table tbody th {
+    color: var(--text-primary);
+    font-weight: 600;
+    width: 24%;
+}
+
+.comparison-table td {
+    color: var(--text-secondary);
+    width: 38%;
+}
+
+.comparison-table td strong {
+    color: var(--text-primary);
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 2px;
+}
+
+.comparison-table td.highlight-col {
+    color: #CBD5E1;
+    background-color: rgba(37, 99, 235, 0.06);
+}
+
+.comparison-table thead th.highlight-col {
+    color: #93C5FD;
+    background-color: rgba(37, 99, 235, 0.12);
+}
+
+.comparison-table tbody tr:last-child th,
+.comparison-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.comparison-note {
+    margin-top: 16px;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.faq-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.faq-item {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.faq-item h3 {
+    font-size: 1.0625rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+    line-height: 1.35;
+}
+
+.faq-item p {
+    font-size: 0.9375rem;
+    color: var(--text-secondary);
+    line-height: 1.65;
+}
+
+.faq-item strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
 /* Showcase Layout */
 .showcase-rows {
     display: flex;
@@ -544,6 +683,15 @@ footer {
     font-size: 1rem;
     color: var(--text-secondary);
     line-height: 1.65;
+}
+
+.showcase-text code {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-size: 0.875em;
+    color: var(--text-primary);
 }
 
 .showcase-image {
@@ -696,15 +844,23 @@ footer {
         padding: 32px 0 48px;
     }
 
-    .app-cta-section {
+    .app-cta-section,
+    .comparison-section,
+    .faq-section {
         padding: 48px 0;
     }
 
     .app-landing-hero .container,
     .app-showcase-section .container,
-    .app-cta-section .container {
+    .app-cta-section .container,
+    .comparison-section .container,
+    .faq-section .container {
         padding-left: 32px;
         padding-right: 32px;
+    }
+
+    .faq-list {
+        grid-template-columns: 1fr;
     }
 
     .hero-actions {
@@ -766,12 +922,15 @@ footer {
 @media (max-width: 640px) {
     .app-landing-hero .container,
     .app-showcase-section .container,
-    .app-cta-section .container {
+    .app-cta-section .container,
+    .comparison-section .container,
+    .faq-section .container {
         padding-left: 28px;
         padding-right: 28px;
     }
 
     .app-landing-hero .hero-actions .btn-primary,
+    .app-landing-hero .hero-actions .btn-secondary,
     .app-cta-section .hero-actions .btn-primary,
     .app-cta-section .hero-actions .btn-secondary {
         width: 100%;
@@ -788,7 +947,8 @@ footer {
         min-height: 22px;
     }
 
-    .logo h1 {
+    .logo h1,
+    .logo .logo-title {
         font-size: 0.875rem;
     }
 

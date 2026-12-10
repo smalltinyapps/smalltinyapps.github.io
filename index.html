@@ -16,6 +16,12 @@
     <meta property="og:url" content="https://smalltinyapps.github.io/">
     <meta property="og:image" content="https://smalltinyapps.github.io/assets/og-image.jpg">
     <meta property="og:site_name" content="Small Tiny Apps">
+
+    <!-- Twitter / X Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Small Tiny Apps | Minimalist Android Utility & Productivity Apps">
+    <meta name="twitter:description" content="High-quality Android tools without the noise. No ads, no tracking, no data harvesting.">
+    <meta name="twitter:image" content="https://smalltinyapps.github.io/assets/og-image.jpg">
     
     <!-- SEO & LLM -->
     <link rel="canonical" href="https://smalltinyapps.github.io/">
@@ -37,7 +43,10 @@
           "name": "Small Tiny Apps",
           "url": "https://smalltinyapps.github.io/",
           "logo": "https://smalltinyapps.github.io/assets/icons/small-tiny-apps.png",
-          "description": "Android development studio building high-quality utility and productivity apps with zero ads, tracking, or data harvesting."
+          "description": "Android development studio building high-quality utility and productivity apps with zero ads, tracking, or data harvesting.",
+          "sameAs": [
+            "https://www.reddit.com/r/TesseraKeyboard/"
+          ]
         },
         {
           "@type": "SoftwareApplication",
@@ -96,13 +105,24 @@
         },
         {
           "@type": "SoftwareApplication",
+          "@id": "https://smalltinyapps.github.io/tessera-keyboard.html#app",
           "name": "Tessera Keyboard",
-          "operatingSystem": "Android",
+          "operatingSystem": "Android 8.0+",
           "applicationCategory": "ProductivityApplication",
-          "url": "https://play.google.com/store/apps/details?id=com.smalltinyapps.tesserakeyboard",
+          "url": "https://smalltinyapps.github.io/tessera-keyboard.html",
+          "installUrl": "https://play.google.com/store/apps/details?id=com.smalltinyapps.tesserakeyboard",
+          "sameAs": [
+            "https://play.google.com/store/apps/details?id=com.smalltinyapps.tesserakeyboard",
+            "https://www.reddit.com/r/TesseraKeyboard/"
+          ],
           "image": "https://smalltinyapps.github.io/assets/icons/tessera-keyboard.png",
-          "description": "The best MessagEase alternative for Android. Fast 3x3 gesture keyboard. Type faster with precision.",
-          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "description": "MessagEase alternative for Android using the 3x3 A-N-I / H-O-R / T-E-S tap-and-flick layout. Offline-first, no ads, and a free core with a one-time $0.99 Pro unlock.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Free core keyboard with an optional one-time $0.99 Pro unlock. No recurring subscription."
+          },
           "author": {"@id": "https://smalltinyapps.github.io/#organization"}
         },
         {
@@ -136,7 +156,7 @@
         <div class="container header-content">
             <a href="/" class="logo">
                 <img src="assets/icons/small-tiny-apps.png" alt="Small Tiny Apps Logo" class="logo-icon">
-                <h1>Small Tiny Apps</h1>
+                <span class="logo-title">Small Tiny Apps</span>
             </a>
             <nav aria-label="Main Navigation">
                 <ul>
@@ -150,7 +170,7 @@
         <section id="apps" class="apps-section" aria-labelledby="apps-heading">
             <div class="container">
                 <header class="section-header">
-                    <h2 id="apps-heading">Our Applications</h2>
+                    <h1 id="apps-heading">Our Applications</h1>
                     <p>High-quality tools without the noise. No ads. No tracking. No data harvesting.<br>Experience mobile exactly the way it was meant to be.</p>
                 </header>
                 
@@ -244,10 +264,10 @@
                     <article class="app-card">
                         <img src="assets/icons/tessera-keyboard.png" alt="Tessera Keyboard App Icon" class="app-icon" loading="lazy">
                         <div class="app-details">
-                            <h3>Tessera Keyboard</h3>
-                            <p class="app-description">The best MessagEase alternative for Android. Fast 3x3 gesture keyboard. Type faster with precision.</p>
+                            <h3><a href="tessera-keyboard.html">Tessera Keyboard</a></h3>
+                            <p class="app-description">3x3 gesture keyboard and MessagEase alternative for Android. Offline-first, 40 themes, 19 languages (24 templates), built-in editing tools, and no subscription.</p>
                             <div class="app-actions">
-                                <a href="tessera-keyboard.html" class="btn-primary app-btn" aria-label="Learn More about Tessera Keyboard">Learn More</a>
+                                <a href="tessera-keyboard.html" class="btn-primary app-btn" aria-label="Explore Tessera Keyboard, a 3x3 MessagEase alternative for Android">Explore Tessera Keyboard</a>
                                 <div class="app-links" style="display: flex; gap: 0.75rem; width: 100%; justify-content: center; align-items: center;">
                                     <a href="privacy-policy-tessera-keyboard.html" class="app-privacy-link" aria-label="Privacy Policy for Tessera Keyboard">Privacy Policy</a>
                                     <span style="color: var(--text-secondary); opacity: 0.5; font-size: 0.8rem;">•</span>
