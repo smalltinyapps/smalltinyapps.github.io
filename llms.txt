@@ -20,8 +20,11 @@ We prioritize clean user interfaces, zero bloated features, and absolute privacy
    - **Functionality:** A premium compass utility featuring a beautiful iOS-style design, a smooth and responsive needle, and absolute data privacy. It operates entirely offline without ads.
 
 3. **Magic Notes: Mentalism Tricks**
-   - **URL:** https://play.google.com/store/apps/details?id=com.smalltinyapps.magicnotes2
-   - **Functionality:** A secret app for magicians and illusionists to perform mentalism, mind-reading, and prediction magic tricks. 
+   - **Website & Routine Overview:** https://smalltinyapps.github.io/magic-notes.html
+   - **Google Play:** https://play.google.com/store/apps/details?id=com.smalltinyapps.magicnotes2
+   - **Platform & Privacy:** Android 8.1+ only (independent closed-source app by Small Tiny Apps; 100% offline with zero Internet, Bluetooth, Camera, or Microphone permissions, zero ads, zero analytics SDKs, and local-only device storage; works reliably in Airplane Mode).
+   - **Pricing:** One-time $3.99 USD upfront purchase on Google Play with no recurring subscription, no advertisements, and no locked in-app purchases. Every routine, prediction mode, theme, and tutorial is unlocked right away upon download.
+   - **Effects & Performer Capabilities:** A mentalism, mind-reading, and prediction utility for magicians, close-up/street performers, and magic hobbyists. Installs on the Android home screen disguised simply as "Notes" with a plain spiral notepad icon and functions as a genuine Material 3 note-taking and vector sketching utility. Enables both crisp written text predictions and organic hand-drawn sketch predictions (with speed-sensitive Pen, Marker, Highlighter, Select, and Eraser tools). Includes two performance modes for seated tabletop routines or impromptu standing/surrounded walkaround magic without a table, automatic screen-awake reliability during reveals, 6 ready-to-perform built-in routines (Coin Flipping, Full Deck of Cards, Text Number Prediction, Hand-Drawn Number Prediction, Color Prediction, and World Cities), unlimited custom text and drawing routines with portable cross-device JSON backup/restore, a codeword-protected hidden magician console, a built-in step-by-step animated tutorial with an interactive practice sandbox, 8 Material 3 color palettes (Light and Dark mode), 3 adjustable font sizes up to Extra Large, and 78 supported languages. Respects The Magician's Code with zero public method spoilers.
 
 4. **Media Extractor for ppt & doc**
    - **URL:** https://play.google.com/store/apps/details?id=com.smalltinyapps.mediaextractor2
